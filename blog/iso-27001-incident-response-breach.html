@@ -67,7 +67,32 @@
         <span class="ghost"></span>
         <div class="blog-wrapper">
             <div class="blog-content">
-            <p>A breach, whether it starts with a stolen login or a supplier being compromised, is something most founders assume won’t happen to them. ISO 27001 won’t change the odds as much as people hope, and anyone telling you a certificate stops you being attacked is overselling it. What it changes is what happens next. The first few days after a breach usually decide whether it stays a contained problem or becomes the thing your customers remember.</p>
+            <p class="rg-lead">A breach, whether it starts with a stolen login or a supplier being compromised, is something most founders assume won’t happen to them. ISO 27001 won’t change the odds as much as people hope, and anyone telling you a certificate stops you being attacked is overselling it. What it changes is what happens next. The first few days after a breach usually decide whether it stays a contained problem or becomes the thing your customers remember.</p>
+
+            <div class="rg-glance">
+                <div class="rg-glance-item">
+                    <div class="rg-g-top"><span class="rg-tag">GDPR</span><span class="rg-pill live">In force</span></div>
+                    <h2>Personal data breaches</h2>
+                    <dl class="rg-g-rows">
+                        <div><dt>Deadline</dt><dd>72 hours to notify the supervisory authority</dd></div>
+                    </dl>
+                </div>
+                <div class="rg-glance-item">
+                    <div class="rg-g-top"><span class="rg-tag">NIS2</span><span class="rg-pill live">In force</span></div>
+                    <h3>Significant incidents</h3>
+                    <dl class="rg-g-rows">
+                        <div><dt>Early warning</dt><dd>24 hours</dd></div>
+                        <div><dt>Full report</dt><dd>72 hours</dd></div>
+                    </dl>
+                </div>
+                <div class="rg-glance-item">
+                    <div class="rg-g-top"><span class="rg-tag">DORA</span><span class="rg-pill live">In force</span></div>
+                    <h3>Major ICT incidents</h3>
+                    <dl class="rg-g-rows">
+                        <div><dt>Initial notice</dt><dd>4 hours after classification</dd></div>
+                    </dl>
+                </div>
+            </div>
 
             <div class="divider"></div>
 
@@ -77,11 +102,41 @@
 
             <p>Now the same morning with ISO 27001 behind you. There’s a plan. People know their roles and who makes the call on containment. The logs are there and go back far enough to show what happened. Someone owns the customer and regulator communication, and the clock was started the moment the incident was confirmed. The breach is still bad, but it’s being handled rather than survived.</p>
 
+            <div class="rg-compare">
+                <div class="rg-compare-col">
+                    <h4>Without ISO 27001</h4>
+                    <ul>
+                        <li>Nobody is sure who’s in charge</li>
+                        <li>Argument over taking systems offline</li>
+                        <li>Logs that go back a shrug’s worth</li>
+                        <li>Customers emailing before you have answers</li>
+                        <li>A legal deadline nobody has started counting</li>
+                    </ul>
+                </div>
+                <div class="rg-compare-col add">
+                    <h4>With ISO 27001</h4>
+                    <ul>
+                        <li>A written plan with defined roles</li>
+                        <li>Clear authority on containment</li>
+                        <li>Logs that show what actually happened</li>
+                        <li>One owner for customer and regulator communication</li>
+                        <li>The clock started when the incident was confirmed</li>
+                    </ul>
+                </div>
+            </div>
+
             <div class="divider"></div>
 
             <h2 class="section-head">What the Standard Actually Gives You</h2>
 
             <p style="margin-top: 2rem;">ISO 27001 requires an incident response process, so there’s a written plan with defined roles and escalation before anything goes wrong. It requires logging and monitoring, so you detect an intrusion yourself in days rather than hearing about it from the attacker months later, and so you have the evidence to work out what actually happened. It expects that plan to have been tested, so the first time you run it isn’t during a real incident. And it requires a review afterwards that feeds back into the system, so the hole that let the attacker in gets closed rather than forgotten.</p>
+
+            <div class="rg-chips" style="margin: 1.6rem 0 2.4rem;">
+                <span class="rg-chip">Incident response process</span>
+                <span class="rg-chip">Logging and monitoring</span>
+                <span class="rg-chip">Tested plan</span>
+                <span class="rg-chip">Post-incident review</span>
+            </div>
 
             <div class="key-point">
                 <span class="key-point-label">Key Point</span>
@@ -94,7 +149,26 @@
 
             <p style="margin-top: 2rem;">When personal data is caught up in a breach, GDPR gives you 72 hours to notify the supervisory authority. If you fall under NIS2 or DORA, the windows are tighter still, as we covered in <a href="/blog/nis2-dora-iso-27001.html">the piece on EU regulation</a>. Hitting those deadlines is close to impossible if you’re also trying to establish what happened from scratch.</p>
 
-            <p>This is where the wider set of standards earns its place. ISO 27701 extends the management system to privacy, which is exactly the ground a personal-data breach lands on. ISO 22301 is the recovery side, getting the business running again rather than only closing the incident.</p>
+            <div class="rg-sub">Notification deadlines, drawn to the 72-hour mark</div>
+            <div class="rg-clock">
+                <div class="rg-clock-row">
+                    <span class="lbl">DORA initial notice</span>
+                    <div class="track-wrap"><div class="rg-track"><i style="width: 6%"></i></div></div>
+                    <span class="hrs">4h</span>
+                </div>
+                <div class="rg-clock-row">
+                    <span class="lbl">NIS2 early warning</span>
+                    <div class="track-wrap"><div class="rg-track"><i style="width: 33%"></i></div></div>
+                    <span class="hrs">24h</span>
+                </div>
+                <div class="rg-clock-row">
+                    <span class="lbl">GDPR and NIS2 full report</span>
+                    <div class="track-wrap"><div class="rg-track"><i style="width: 100%"></i></div></div>
+                    <span class="hrs">72h</span>
+                </div>
+            </div>
+
+            <p style="margin-top: 1.6rem;">This is where the wider set of standards earns its place. ISO 27701 extends the management system to privacy, which is exactly the ground a personal-data breach lands on. ISO 22301 is the recovery side, getting the business running again rather than only closing the incident.</p>
 
             <div class="divider"></div>
 
@@ -108,7 +182,10 @@
 
             <p style="margin-top: 2rem;">We build the incident response process as part of the management system, not as a document that gets written once and never opened again. That means making sure the logging is genuinely in place, the roles are clear, the notification obligations are understood before you need them, and the plan has been run through at least once so it works under real pressure. The aim is that if the bad morning comes, you’re handling it rather than inventing the response as you go.</p>
 
-            <p>If you’ve been asked for ISO 27001, or you’ve looked at your own incident plan and realised it only exists on paper, we’re happy to talk it through.</p>
+            <div class="rg-cta">
+                <h3>If you’ve been asked for ISO 27001, or you’ve looked at your own incident plan and realised it only exists on paper, we’re happy to talk it through.</h3>
+                <a href="/book.html" class="btn btn-accent" data-magnetic>Book a call</a>
+            </div>
 
             <p style="color: var(--faint); font-size: 0.95rem; margin-top: 2.4rem;">Last reviewed: November 2026. This article is general information, not legal advice. Breach notification obligations depend on your circumstances and the regulations that apply to you.</p>
             </div>
